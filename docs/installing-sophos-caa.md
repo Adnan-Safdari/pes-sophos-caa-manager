@@ -125,15 +125,14 @@ nano "$HOME/.caa/caa.conf"
 Set the fields using this format:
 
 ```text
-Copernicus host: 192.168.254.1
+Copernicus host: 0.0.0.0
 Username: YOUR_USERNAME
 Password: YOUR_PASSWORD
 ```
 
 Important:
 
-- Keep the Copernicus host set to `192.168.254.1` for the documented PES RR
-  Campus setup.
+- Keep the Copernicus host set to `0.0.0.0` as it is the default address for communication.
 - Replace the username and password placeholders with your own PES
   captive-portal credentials.
 - When changing an existing password, remove the previous encrypted-password
